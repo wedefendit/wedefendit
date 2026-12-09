@@ -66,6 +66,13 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: permissionsPolicy },
 ];
 
+const APPLE_APP_SITE_ASSOCIATION_PATH =
+  "/.well-known/apple-app-site-association";
+
+const appleAppSiteAssociationHeaders = [
+  { key: "Content-Type", value: "application/json" },
+];
+
 const nextConfig: NextConfig = {
   devIndicators: false,
   experimental: {
@@ -76,6 +83,10 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: securityHeaders,
+      },
+      {
+        source: APPLE_APP_SITE_ASSOCIATION_PATH,
+        headers: appleAppSiteAssociationHeaders,
       },
     ]);
   },

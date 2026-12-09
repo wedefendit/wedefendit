@@ -15,19 +15,19 @@
   "dependencies": {
     "leaflet": "1.9.4",
     "lucide-react": "0.511.0",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
   "devDependencies": {
     "@playwright/test": "1.64.0",
-    "@tailwindcss/postcss": "4.1.7",
+    "@tailwindcss/postcss": "4.1.18",
     "@types/leaflet": "1.9.21",
     "@types/node": "20.19.39",
     "@types/react": "19.1.4",
     "@types/react-dom": "19.1.5",
     "oxlint": "1.83.0",
-    "tailwindcss": "4.1.7",
+    "tailwindcss": "4.1.18",
     "typescript": "5.8.3",
     "vitest": "4.1.12"
   },
@@ -35,7 +35,6 @@
     "postcss": "8.5.23"
   },
   "allowScripts": {
-    "@tailwindcss/oxide@4.1.7": true,
     "unrs-resolver@1.7.2": true
   },
   "dis": {
